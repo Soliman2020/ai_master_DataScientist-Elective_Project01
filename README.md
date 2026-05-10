@@ -4,7 +4,7 @@ A comprehensive data science project analyzing the StackOverflow Developer Surve
 
 ## Motivation
 
-This project was developed as part of the Udacity Data Scientist elective program. The goal is to analyze the annual StackOverflow Developer Survey to answer key business questions about developer demographics, compensation drivers, and career trajectories. The analysis aims to provide actionable insights for understanding what factors influence developer salaries and to build predictive models for compensation estimation.
+This project was developed as part of the Udacity Data Scientist elective program. The goal is to analyze the annual StackOverflow Developer Survey 2025 to answer key business questions about developer demographics, compensation drivers, and career trajectories. The analysis aims to provide actionable insights for understanding what factors influence developer salaries and to build predictive models for compensation estimation.
 
 ## Libraries Used
 
@@ -24,7 +24,7 @@ The project uses the following Python libraries:
 | File | Description |
 |------|-------------|
 | `project.ipynb` | Main Jupyter notebook containing the complete CRISP-DM analysis workflow (EDA, data cleaning, modeling, evaluation) |
-| `results.csv` | StackOverflow Developer Survey dataset (49,191 rows × 172 columns) |
+| `results.csv` | [StackOverflow Developer Survey dataset (49,191 rows × 172 columns)](https://github.com/StackExchange/Survey/blob/main/packages/archive/2025/results.csv) |
 | `requirements.txt` | Python dependencies required to run the project |
 | `README.md` | This file |
 
@@ -56,11 +56,11 @@ The `visualizations/` directory contains all generated plots:
 
 | Model | RMSE | R² Score |
 |-------|------|----------|
-| Gradient Boosting | $50,039 | 0.2286 |
-| Ridge Regression | $50,675 | 0.2089 |
-| Linear Regression | $50,676 | 0.2089 |
-| XGBoost | $51,130 | 0.1946 |
-| Random Forest | $53,413 | 0.1211 |
+| Gradient Boosting | 50,039 | 0.2286 |
+| Ridge Regression | 50,675 | 0.2089 |
+| Linear Regression | 50,676 | 0.2089 |
+| XGBoost | 51,130 | 0.1946 |
+| Random Forest | 53,413 | 0.1211 |
 
 4. **Best Model**: Gradient Boosting achieved the best performance with R² = 0.2286, explaining approximately 23% of the variance in compensation.
 
